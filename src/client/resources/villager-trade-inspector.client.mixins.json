@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "com.jakedaniel.villagertradeinspector.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"MerchantScreenMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
